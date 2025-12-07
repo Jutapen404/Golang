@@ -54,3 +54,4 @@ fmt.Println("Berat badan  :", berat, "kg")
 fmt.Printf("Berat ideal  : %.2f kg\n", ideal) // Menggunakan Printf untuk format desimal 2 angka
 fmt.Println("Status       :", status)
 fmt.Println("-----------------------------")
+}
